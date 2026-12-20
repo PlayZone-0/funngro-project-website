@@ -1,0 +1,6 @@
+{
+  "name": "Funngro — Teenlancer Platform for Companies & Teens",
+  "description": "Redesigned Funngro platform featuring dedicated Company and Teen experiences connecting 70+ Lakh Indian Teenlancers (ages 14–25) with 5,000+ brands across 12+ digital categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
